@@ -2,7 +2,7 @@ Introduction
 
 We touch them every day, often without realizing it. Whether you are reheating lunch in a microwave, setting the speed on a treadmill, or operating a control panel in a hospital, you are likely using a membrane switch.
 
-As an engineer, I’ve noticed a trend: while touchscreens get all the glory in consumer tech, [text](https://www.jasperele.com/products_detail/membrane-switch-solutions.html) remain the industry standard for reliable, rugged, and cost-effective interfaces. Why? Because sometimes, you just need a button that works—rain or shine, with or without gloves.
+As an engineer, I’ve noticed a trend: while touchscreens get all the glory in consumer tech, [membraneswitch](https://www.jasperele.com/products_detail/membrane-switch-solutions.html) remain the industry standard for reliable, rugged, and cost-effective interfaces. Why? Because sometimes, you just need a button that works—rain or shine, with or without gloves.
 
 In this guide, I will walk you through exactly what a membrane switch is, how it is constructed, and why it might be the perfect solution for your next hardware project.
 
